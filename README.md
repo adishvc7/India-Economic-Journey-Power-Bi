@@ -1,2 +1,16 @@
-# India-Economic-Journey---Power-Bi
-A Power BI project exploring India's economic growth, development, challenges and future outlook from 1961 to 2030.
+## 📸 Dashboard Preview
+
+### 1. Home
+![Home](home.png)
+
+### 2. Overview
+![Overview](overview.png)
+
+### 3. Development
+![Development](development.png)
+
+### 4. Economic Challenges
+![Economic Challenges](economic-challenges.png)
+
+### 5. Outlook
+![Outlook](outlook.png)
