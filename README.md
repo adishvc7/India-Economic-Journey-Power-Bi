@@ -1,4 +1,4 @@
-# India's Economic Journey (1961–2030)
+## India's Economic Journey (1961–2030)
 
 A multi-page Power BI project exploring India's economic journey through historical data, development trends, economic challenges and future projections.
 
@@ -31,7 +31,7 @@ To explore India's economic progress, identify important trends and present comp
 
 ---
 
-## 📸 Dashboard Preview
+## Dashboard Preview
 
 ### 1. Home
 ![Home](1-%20Home.png)
@@ -47,3 +47,13 @@ To explore India's economic progress, identify important trends and present comp
 
 ### 5. Outlook
 ![Outlook](5-%20Outlook.png)
+
+---
+
+## Key Learnings
+
+- Working with economic datasets from multiple sources.
+- Preparing and organising data using Power Query.
+- Designing multi-page Power BI dashboards.
+- Presenting economic trends through charts, KPIs and insights.
+- Understanding the difference between historical data and future projections.
