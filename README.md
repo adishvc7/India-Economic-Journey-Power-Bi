@@ -28,3 +28,22 @@ This project explores India's economic growth and transformation from 1961 to 20
 ## Project Objective
 
 To explore India's economic progress, identify important trends and present complex economic information in a clear and understandable way.
+
+---
+
+## 📸 Dashboard Preview
+
+### 1. Home
+![Home](1-%20Home.png)
+
+### 2. Overview
+![Overview](2-%20Overview.png)
+
+### 3. Development
+![Development](3-%20Development.png)
+
+### 4. Economic Challenges
+![Economic Challenges](4-%20Challenges.png)
+
+### 5. Outlook
+![Outlook](5-%20Outlook.png)
