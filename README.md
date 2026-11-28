@@ -1,16 +1,30 @@
-## 📸 Dashboard Preview
+# India's Economic Journey (1961–2030)
 
-### 1. Home
-![Home](home.png)
+A multi-page Power BI project exploring India's economic journey through historical data, development trends, economic challenges and future projections.
 
-### 2. Overview
-![Overview](overview.png)
+## Project Overview
 
-### 3. Development
-![Development](development.png)
+This project explores India's economic growth and transformation from 1961 to 2030. It presents key economic indicators through interactive dashboards, charts and insights.
 
-### 4. Economic Challenges
-![Economic Challenges](economic-challenges.png)
+## Key Areas
 
-### 5. Outlook
-![Outlook](outlook.png)
+- **Overview:** GDP, GDP per capita, population and economic growth.
+- **Development:** Population trends, life expectancy and international trade.
+- **Economic Challenges:** Inflation, unemployment and poverty.
+- **Outlook:** India's projected economic direction towards 2030.
+
+## Tools Used
+
+- Microsoft Power BI
+- Power Query
+- Microsoft Excel
+
+## Data Sources
+
+- World Bank
+- International Monetary Fund (IMF)
+- Additional research sources
+
+## Project Objective
+
+To explore India's economic progress, identify important trends and present complex economic information in a clear and understandable way.
